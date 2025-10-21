@@ -1,0 +1,17 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  お問い合わせ
+  ----------------
+*/
+
+.contact {
+
+  .hero-lower {
+    background: url("../img/contact/bg-hero.webp") 50% / cover no-repeat;
+    @media #{vars.$sp} {
+      background-position: 85% 50%;
+    }
+  }
+
+}

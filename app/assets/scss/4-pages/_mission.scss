@@ -1,0 +1,17 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  ミッション
+  ----------------
+*/
+
+.mission {
+  
+  .hero-lower {
+    background: url("../img/mission/bg-hero.webp") 50% / cover no-repeat;
+    @media #{vars.$sp} {
+      background-position: 70% 50%;
+    }
+  }
+
+}

@@ -1,0 +1,552 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  common
+  ----------------
+*/
+
+.sns-share {
+  margin-bottom: 30px;
+  @media #{vars.$sp} {
+    margin-bottom: 15px;
+  }
+}
+
+.single .sns-share a[target="_blank"] {
+  position: static;
+  padding-left: 0;
+  color: inherit;
+  text-decoration: none;
+  &::after {
+    content: none;
+  }
+}
+
+.relation {
+  background: #F5F7F7;
+  padding: 30px;
+  margin-top: 70px;
+  @media #{vars.$sp} {
+    padding: 15px;
+    margin-top: 30px;
+  }
+  &__ttl {
+    font-size: clamp(16px, (20 / vars.$max * 100vw), 20px);
+    font-weight: bold;
+    margin-bottom: 20px;
+    @media #{vars.$sp} {
+      margin-bottom: 15px;
+    }
+  }
+  .main-conts {
+    width: 100%;
+    .article__ttl,.pagination {
+      display: none;
+    }
+    .article__wrap {
+      margin-bottom: 0;
+      .item {
+        &:not(:last-child) {
+          margin-bottom: 20px;
+          @media #{vars.$sp} {
+            margin-bottom: 15px;
+          }
+        }
+        &__img {
+          width: 34%;
+          @media #{vars.$sp} {
+            width: 85%;
+          }
+          img {
+            // aspect-ratio: 3 / 2;
+          }
+        }
+        &__box {
+          width: calc(100% - 34%);
+          @media #{vars.$sp} {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+}
+
+.time {
+  display: inline-block;
+  font-size: clamp(10px, (12 / vars.$max * 100vw), 12px);
+  position: relative;
+  &.public {
+    padding-left: 20px;
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      margin: auto;
+      width: 15px;
+      height: 15px;
+      background: url("../img/common/public.png") 50% / contain no-repeat;
+    }
+  }
+  &.update {
+    padding-left: 20px;
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      margin: auto;
+      width: 15px;
+      height: 15px;
+      background: url("../img/common/update.png") 50% / contain no-repeat;
+    }
+  }
+}
+
+.cat {
+  font-size: clamp(10px, (12 / vars.$max * 100vw), 12px);
+  font-weight: bold;
+  position: relative;
+  padding: 2px 15px 2px 25px;
+  border: 1px solid #262D4D;
+  border-radius: 5px;
+  &::before {
+    content: "#";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 12px;
+    margin: auto;
+    line-height: 2.3;
+  }
+}
+
+.blogList {
+  margin-bottom: 20px;
+  @media #{vars.$sp} {
+    margin-bottom: 15px;
+  }
+  .item {
+    &:not(:last-child) {
+      margin-bottom: 15px;
+    }
+    &__img {
+      width: 30%;
+      img {
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+      }
+    }
+    &__ttl {
+      width: calc(100% - 30% - 15px);
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      overflow: hidden;
+      font-size: clamp(12px, (14 / vars.$max * 100vw), 14px);
+    }
+    &:hover {
+      opacity: 1;
+      .item__ttl {
+        color: #B81C21;
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+.tagSearch {
+  &__list {
+    a {
+      font-size: clamp(12px, (14 / vars.$max * 100vw), 14px);
+      font-weight: bold;
+      position: relative;
+      padding: 2px 15px 2px 25px;
+      border: 1px solid #262D4D;
+      border-radius: 5px;
+      &::before {
+        content: "#";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 12px;
+        margin: auto;
+        line-height: 2.3;
+      }
+      &:hover {
+        opacity: 1;
+        background: #262D4D;
+        color: #fff;
+      }
+    }
+  }
+}
+
+.search {
+  margin: 0 auto 20px;
+  @media #{vars.$sp} {
+    width: 80%;
+    margin: 0 auto 15px;
+  }
+  &__form {
+    position: relative;
+  }
+  &__input[type=search] {
+    display: block;
+    width: 100%;
+    height: 50px;
+    padding: 5px 10px;
+    background: #F2F2F2;
+    border-radius: 30px;
+    border: 2px solid #DDD;
+    &::placeholder {
+      color: #8B8E9D;
+      font-weight: 700;
+      padding-left: 30px;
+    }
+    @media #{vars.$sp} {
+      height: 40px;
+    }
+  }
+  &__btn {
+    display: block;
+    width: 55px;
+    height: 55px;
+    padding: 13px 15px 17px;
+    position: absolute;
+    top: 0;
+    right: 5px;
+    z-index: 3;
+    border-radius: 50%;
+    @media #{vars.$sp} {
+      width: 35px;
+      height: 35px;
+      padding: 6px 7px 9px;
+    }
+    img {
+      transition: all .3s;
+    }
+    &:hover {
+      img {
+        transform: scale(1.2);
+      }
+    }
+  }
+}
+
+.hero-lower {
+  height: 215px;
+  @media #{vars.$sp} {
+    height: 160px;
+  }
+  .containers {
+    padding: 40px 15px;
+    @media #{vars.$sp} {
+      padding: 20px 15px;
+    }
+  }
+  &__sub {
+    display: inline-block;
+    font-size: clamp(16px, (20 / vars.$max * 100vw), 20px);
+    font-weight: 700;
+    line-height: 1.5;
+    padding: 0 40px;
+    margin-bottom: 20px;
+    position: relative;
+    @media #{vars.$sp} {
+      padding: 0 30px;
+      margin-bottom: 10px;
+    }
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      margin: auto;
+      width: 25px;
+      height: 1px;
+      background: #222;
+      @media #{vars.$sp} {
+        width: 20px;
+      }
+    }
+    &::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      right: 0;
+      margin: auto;
+      width: 25px;
+      height: 1px;
+      background: #222;
+      @media #{vars.$sp} {
+        width: 20px;
+      }
+    }
+  }
+}
+
+.intro {
+  &__box {
+    margin-bottom: 70px;
+    @media #{vars.$sp} {
+      margin-bottom: 30px;
+    }
+    p {
+      &:not(:last-child) {
+        margin-bottom: 30px;
+        @media #{vars.$sp} {
+          margin-bottom: 15px;
+        }
+      }
+    }
+  }
+  .card {
+    &__box {
+      width: calc(100% / 2 - 25px);
+      padding: 45px 40px 35px;
+      background: #fff;
+      box-shadow: 0 3px 10px rgba(19,41,59,0.16);
+      border-radius: 5px;
+      @media #{vars.$sp} {
+        width: 100%;
+        padding: 20px 15px 15px;
+      }
+      &--sub {
+        display: inline-block;
+        font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+        font-weight: 700;
+        line-height: 1.5;
+        padding: 0 40px;
+        margin-bottom: 15px;
+        position: relative;
+        @media #{vars.$sp} {
+          padding: 0 30px;
+          margin-bottom: 10px;
+        }
+        &::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          left: 0;
+          margin: auto;
+          width: 25px;
+          height: 1px;
+          background: #222;
+          @media #{vars.$sp} {
+            width: 20px;
+          }
+        }
+        &::after {
+          content: "";
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          right: 0;
+          margin: auto;
+          width: 25px;
+          height: 1px;
+          background: #222;
+          @media #{vars.$sp} {
+            width: 20px;
+          }
+        }
+      }
+      &--ttl {
+        text-align: center;
+        font-size: clamp(16px, (20 / vars.$max * 100vw), 20px);
+        font-weight: bold;
+        margin-bottom: 20px;
+        @media #{vars.$sp} {
+          margin-bottom: 10px;
+        }
+        img {
+          max-width: 193px;
+          padding: 0 10px 10px 0;
+        }
+      }
+      &--txt {
+        margin-bottom: 30px;
+        @media #{vars.$sp} {
+          margin-bottom: 15px;
+        }
+      }
+      .more {
+        width: 100%;
+        @media #{vars.$sp} {
+          width: 85%;
+        }
+      }
+      .note {
+        text-align: center;
+        margin-top: 10px;
+      }
+      &:hover {
+        opacity: 1;
+        box-shadow: 0 3px 10px rgba(19,41,59,0.5);
+        .more {
+          background: #fff;
+          border: 2px solid #B81C21;
+          &:before {
+            right: 10px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.brand {
+  margin-top: 80px;
+  text-align: center;
+  padding: 50px 25px;
+  background: #F2F2F2;
+  @media #{vars.$sp} {
+    margin-top: 30px;
+    padding: 20px 15px;
+  }
+  .ttl-tertiary {
+    font-weight: 700;
+    margin-bottom: 30px;
+    @media #{vars.$sp} {
+      margin-bottom: 15px;
+    }
+  }
+  &__txt {
+    margin-bottom: 30px;
+    @media #{vars.$sp} {
+      margin-bottom: 15px;
+    }
+  }
+  .more.bgW {
+    &:before {
+      background: url("../img/common/bg-more02.svg") 50% / contain no-repeat;
+    }
+  }
+}
+
+ .pic {
+  margin-bottom: 20px;
+  @media #{vars.$sp} {
+    margin-bottom: 15px;
+  }
+  &::after{
+    content:"";
+    display: block;
+    width: calc(100% / 3 - 40px);
+  }
+  &__box {
+    width: calc(100% / 3 - 40px);
+    text-align: center;
+    @media #{vars.$sp} {
+      width: 100%;
+      &:not(:last-child) {
+        margin-bottom: 15px;
+      }
+    }
+    &--ttl {
+      font-size: clamp(16px, (20 / vars.$max * 100vw), 20px);
+      font-weight: bold;
+      margin-bottom: 20px;
+      @media #{vars.$sp} {
+        margin-bottom: 15px;
+      }
+    }
+    &--img {
+      margin-bottom: 20px;
+      border-radius: 20px;
+      overflow: hidden;
+      @media #{vars.$sp} {
+        margin-bottom: 15px;
+        height: auto;
+      }
+      img {
+        height: 203px;
+        object-fit: cover;
+        aspect-ratio: 16 / 9;
+        border-radius: 20px;
+        transition: all .3s;
+        @media #{vars.$sp} {
+          height: 150px;
+        }
+        &.bor {
+          border: 1px solid #ccc;
+        }
+      }
+
+    }
+    &--txt {
+
+    }
+  }
+}
+
+#toc_container {
+  border: 0;
+  width: 100%;
+  display: block;
+  font-size: inherit;
+  background: #F7F7F7;
+  padding: 30px 40px;
+  margin-bottom: 60px;
+  @media #{vars.$sp} {
+    padding: 15px;
+    margin-bottom: 30px;
+  }
+  p.toc_title {
+    font-size: clamp(16px, (18 / vars.$max * 100vw), 18px);
+    font-weight: bold;
+    color: #B81C21;
+    padding-bottom: 10px;
+    border-bottom: 1px dashed #333;
+    margin-bottom: 20px;
+    position: relative;
+    @media #{vars.$sp} {
+      margin-bottom: 15px;
+    }
+  }
+  .toc_list {
+    li {
+      &:not(:last-child) {
+        margin-bottom: 20px;
+        @media #{vars.$sp} {
+          margin-bottom: 15px;
+        }
+      }
+      a {
+        font-weight: 700;
+      }
+      > ul {
+        margin-top: 10px;
+        li {
+          padding-left: 1em;
+          position: relative;
+          &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            margin: auto;
+            width: 7px;
+            height: 2px;
+            border-radius: 3px;
+            background: #262626;
+          }
+          &:not(:last-child) {
+            margin-bottom: 5px;
+          }
+          a {
+            font-weight: normal;
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}  
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main class="blog arc">
+
+  <section class="hero-lower core">
+    <div class="containers">
+      <h1 class="ttl-primary-lower" data-aos="fade-up">社内ブログ</h1>
+      <div class="hero-lower__txt" data-aos="fade-up">アセットメントという会社について少しでも知っていただきたく、<br>企業活動や社内のことについて書いています。是非ご覧ください。</div>
+    </div>
+  </section>
+
+  <section class="breadcrumb">
+    <div class="containers">
+      <ul class="flex fS">
+        <li><a href="/">TOP</a></li>
+        <li>社内ブログTOP</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="">
+    <div class="containers-m narrow flex">
+
+      {% include 'partial/main-conts.njk' %}
+
+      {% include 'partial/sidebar.njk' %}
+      
+    </div>
+  </section>
+
+</main>
+
+{% endblock %}

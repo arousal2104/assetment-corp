@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="76" viewBox="0 0 76 76">
+  <g id="グループ_10034" data-name="グループ 10034" transform="translate(-735 -843)">
+    <rect id="長方形_23196" data-name="長方形 23196" width="76" height="76" transform="translate(735 843)" fill="#fff" opacity="0"/>
+    <g id="グループ_10032" data-name="グループ 10032" transform="translate(-4 -1)">
+      <g id="グループ_10031" data-name="グループ 10031">
+        <rect id="長方形_23191" data-name="長方形 23191" width="18" height="28" transform="translate(751 875)" fill="#262d4d"/>
+        <rect id="長方形_23192" data-name="長方形 23192" width="5" height="5.5" transform="translate(757.094 880)" fill="#fff"/>
+        <g id="グループ_10030" data-name="グループ 10030">
+          <g id="グループ_10029" data-name="グループ 10029">
+            <rect id="長方形_23195" data-name="長方形 23195" width="5" height="5" transform="translate(788 890)" fill="#e67045"/>
+            <rect id="長方形_23194" data-name="長方形 23194" width="5" height="5" transform="translate(778 890)" fill="#e67045"/>
+          </g>
+          <g id="グループ_10028" data-name="グループ 10028">
+            <rect id="長方形_23195-2" data-name="長方形 23195" width="5" height="5" transform="translate(788 879)" fill="#e67045"/>
+            <rect id="長方形_23194-2" data-name="長方形 23194" width="5" height="5" transform="translate(778 879)" fill="#e67045"/>
+          </g>
+          <g id="グループ_10027" data-name="グループ 10027">
+            <rect id="長方形_23195-3" data-name="長方形 23195" width="5" height="5" transform="translate(788 868)" fill="#e67045"/>
+            <rect id="長方形_23194-3" data-name="長方形 23194" width="5" height="5" transform="translate(778 868)" fill="#e67045"/>
+          </g>
+        </g>
+        <rect id="長方形_23193" data-name="長方形 23193" width="5" height="5.5" transform="translate(757.094 890)" fill="#fff"/>
+        <path id="パス_22020" data-name="パス 22020" d="M42,31.5H0A1.5,1.5,0,0,1-1.5,30,1.5,1.5,0,0,1,0,28.5H40.5V1.5H0A1.5,1.5,0,0,1-1.5,0,1.5,1.5,0,0,1,0-1.5H42A1.5,1.5,0,0,1,43.5,0V30A1.5,1.5,0,0,1,42,31.5Z" transform="translate(770.5 902.236) rotate(-90)" fill="#e67045"/>
+      </g>
+      <path id="線_120" data-name="線 120" d="M63,1H0V-1H63Z" transform="translate(745.5 903.5)" fill="#262d4d"/>
+    </g>
+  </g>
+</svg>

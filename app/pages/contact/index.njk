@@ -1,0 +1,63 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}  
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main class="contact">
+
+  <section class="hero-lower core">
+    <div class="containers">
+      <h1 class="ttl-primary-lower" data-aos="fade-up">お問い合わせ</h1>
+    </div>
+  </section>
+
+  <section class="breadcrumb">
+    <div class="containers">
+      <ul class="flex fS">
+        <li><a href="/">TOP</a></li>
+        <li>お問い合わせ</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="intro">
+    <div class="containers-s narrow">
+      <h2 class="ttl-tertiary" data-aos="fade-up">お問い合わせ内容を下のボタンからお選びください。</h2>
+      <div class="flex gap40 card" data-aos="fade-up">
+        <a href="#" class="card__box">
+          <h3 class="card__box--ttl"><img src="/assets/img/contact/img-assetment.svg" alt="AssetmentNeo" loading="lazy" decoding="async" width="183" height="25">に<br>関するお問い合わせ</h3>
+          <div class="more">お問い合わせをする</div>
+          <div class="note">※サービスサイトにリンクします</div>
+        </a>
+        <a href="/contact/other/" class="card__box">
+          <h3 class="card__box--ttl">アライアンスや採用、その他<br>お問い合わせ</h3>
+          <div class="more">お問い合わせをする</div>
+        </a>
+      </div>
+      <div class="brand" data-aos="fade-up">
+        <h3 class="ttl-tertiary">Assetment Neoをご利用中のお客様</h3>
+        <div class="brand__txt">現在Assetment Neoをご利用中のお客様は、サポートサイトをご活用ください。<br>サポートサイトのログイン情報は、保守窓口として登録された責任者様、担当者様に通知しています。</div>
+        <a href="#" class="more bgW">サポートサイトはこちら</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+{% endblock %}

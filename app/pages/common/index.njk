@@ -1,0 +1,61 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}  
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+
+  <section class="hero-lower core">
+    <div class="containers">
+      <h1 class="ttl-primary-lower">会社情報</h1>
+      <a href="#" class="more">一覧を見る</a>
+      <a href="#" class="more bgW">一覧を見る</a>
+      <a href="#" class="more bgB">詳しくはこちら</a>
+    </div>
+  </section>
+
+  <section class="hero-lower core">
+    <div class="containers">
+      <div class="hero-lower__sub">ミッション</div>
+      <h1 class="ttl-primary-lower tiny">お客様に<b>社内資産が紛失しない会社</b>になってほしいと<br>本気で考えています。</h1>
+    </div>
+  </section>
+
+  <section class="breadcrumb">
+    <div class="containers">
+      <ul class="flex fS">
+        <li><a href="/">TOP</a></li>
+        <li>ミッション</li>
+      </ul>
+    </div>
+  </section>
+
+  <nav class="pagination">
+		<div class="nav-links">
+      <a class="prev page-numbers" href="#"><span></span></a>
+      <a class="page-numbers" href="#">1</a>
+      <span class="page-numbers current">2</span>
+      <a class="page-numbers" href="#">3</a>
+      <a class="next page-numbers" href="#"><span></span></a>
+    </div>
+	</nav>
+
+</main>
+
+{% endblock %}

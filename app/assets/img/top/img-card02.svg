@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="76" viewBox="0 0 150 76">
+  <g id="グループ_10103" data-name="グループ 10103" transform="translate(-660 -2315)">
+    <rect id="長方形_23206" data-name="長方形 23206" width="150" height="76" transform="translate(660 2315)" opacity="0.002"/>
+    <g id="グループ_10106" data-name="グループ 10106">
+      <g id="グループ_10023" data-name="グループ 10023" transform="translate(693.172 2326.634)">
+        <path id="長方形_23178_-_アウトライン" data-name="長方形 23178 - アウトライン" d="M2.614,2.585V56.009H40.078V2.585H2.614M2.614,0H40.078a2.6,2.6,0,0,1,2.614,2.585V56.009a2.6,2.6,0,0,1-2.614,2.585H2.614A2.6,2.6,0,0,1,0,56.009V2.585A2.6,2.6,0,0,1,2.614,0Z" transform="translate(0.219 0)" fill="#2a3351"/>
+        <path id="長方形_23179" data-name="長方形 23179" d="M3,0H39a3,3,0,0,1,3,3V21a0,0,0,0,1,0,0H0a0,0,0,0,1,0,0V3A3,3,0,0,1,3,0Z" transform="translate(0.828 0.366)" fill="#2a3351"/>
+        <rect id="長方形_23180" data-name="長方形 23180" width="27" height="8" transform="translate(7.828 7.366)" fill="#e9e9f0"/>
+        <g id="グループ_10041" data-name="グループ 10041" transform="translate(1)">
+          <rect id="長方形_23181" data-name="長方形 23181" width="5" height="5" transform="translate(8.828 27.366)" fill="#2a3351"/>
+          <rect id="長方形_23186" data-name="長方形 23186" width="5" height="5" transform="translate(18.828 27.366)" fill="#2a3351"/>
+          <rect id="長方形_23189" data-name="長方形 23189" width="5" height="5" transform="translate(28.828 27.366)" fill="#2a3351"/>
+          <rect id="長方形_23182" data-name="長方形 23182" width="5" height="5" transform="translate(8.828 36.366)" fill="#2a3351"/>
+          <rect id="長方形_23198" data-name="長方形 23198" width="5" height="5" transform="translate(8.828 45.366)" fill="#2a3351"/>
+          <rect id="長方形_23185" data-name="長方形 23185" width="5" height="5" transform="translate(18.828 36.366)" fill="#2a3351"/>
+          <rect id="長方形_23199" data-name="長方形 23199" width="5" height="5" transform="translate(18.828 45.366)" fill="#2a3351"/>
+          <rect id="長方形_23188" data-name="長方形 23188" width="5" height="14" transform="translate(28.828 36.366)" fill="#2a3351"/>
+        </g>
+      </g>
+      <g id="グループ_10024" data-name="グループ 10024" transform="translate(748.273 2325.772)">
+        <path id="パス_22007" data-name="パス 22007" d="M179.672,149.833l3.914,3.019a2.459,2.459,0,0,0,4.9-.3c0-.052-.012-.1-.016-.153l5.735-6.785a.956.956,0,1,0-1.414-1.258l-5.635,6.02a2.378,2.378,0,0,0-2.343.038l-3.684-2.566a1.244,1.244,0,0,0-1.457,1.987Z" transform="translate(-165.949 -132.435)" fill="#e67045"/>
+        <path id="パス_22009" data-name="パス 22009" d="M17,36A18.985,18.985,0,0,1-2,17,19.12,19.12,0,0,1,.545,7.5L4.027,9.463A15.168,15.168,0,0,0,2,17,15,15,0,1,0,17,2V-2A18.994,18.994,0,0,1,30.433,30.433,18.946,18.946,0,0,1,17,36Z" transform="translate(3.233 2.818)" fill="#e67045"/>
+        <path id="多角形_40" data-name="多角形 40" d="M4.772,1.789a1,1,0,0,1,1.789,0l4.048,8.1a1,1,0,0,1-.894,1.447h-8.1A1,1,0,0,1,.724,9.886Z" transform="translate(5.837 0) rotate(31)" fill="#e67045"/>
+      </g>
+    </g>
+  </g>
+</svg>

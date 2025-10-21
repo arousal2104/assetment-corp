@@ -1,0 +1,161 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  各　見出し
+  ----------------
+*/
+.ttl-primary {
+	font-size: clamp(32px, (64 / vars.$max * 100vw), 64px);
+  font-family: vars.$jost;
+  color: #1F4566;
+	line-height: 1.5;
+	margin-bottom: 45px;
+	@media #{vars.$sp} {
+		margin-bottom: 20px;
+	}
+  small {
+    display: block;
+    font-size: clamp(16px, (30 / vars.$max * 100vw), 30px);
+  }
+}
+
+.ttl-primary-lower {
+	font-size: clamp(20px, (32 / vars.$max * 100vw), 32px);
+	font-weight: 700;
+	line-height: 1.5;
+  text-align: center;
+  &.tiny {
+    font-size: clamp(18px, (24 / vars.$max * 100vw), 24px);
+  }
+  b {
+    display: inline-block;
+    font-size: clamp(20px, (28 / vars.$max * 100vw), 28px);
+    position: relative;
+    padding: 0 30px;
+    @media #{vars.$sp} {
+      padding: 0 25px;
+    }
+    &::before {
+      content: "";
+      position: absolute;
+      top: 5px;
+      left: 10px;
+      width: 14px;
+      height: 12px;
+      background: url("../img/common/dq-top.svg") 50% / contain no-repeat;
+      @media #{vars.$sp} {
+        width: 12px;
+        height: 10px;
+      }
+    }
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: 5px;
+      right: 10px;
+      width: 14px;
+      height: 12px;
+      background: url("../img/common/dq-bottom.svg") 50% / contain no-repeat;
+      @media #{vars.$sp} {
+        width: 12px;
+        height: 10px;
+      }
+    }
+  }
+}
+
+.ttl-secondary {
+	font-size: clamp(20px, (36 / vars.$max * 100vw), 36px);
+	font-weight: 700;
+	line-height: 1.5;
+	text-align: center;
+	margin-bottom: 40px;
+	@media #{vars.$sp} {
+		margin-bottom: 20px;
+	}
+  &.cW {
+    color: #fff;
+  }
+}
+
+.ttl-top {
+  font-family: vars.$jost;
+  font-size: clamp(36px, (50 / vars.$max * 100vw), 50px);
+  margin-bottom: 50px;
+  line-height: 1.5;
+  @media #{vars.$sp} {
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  small {
+    display: block;
+    font-family: vars.$font-family;
+    font-size: clamp(12px, (14 / vars.$max * 100vw), 14px);
+  }
+  &.taC {
+    text-align: center;
+  }
+}
+
+.ttl-tertiary {
+	font-size: clamp(16px, (20 / vars.$max * 100vw), 20px);
+  text-align: center;
+	margin-bottom: 40px;
+	@media #{vars.$sp} {
+		margin-bottom: 20px;
+	}
+}
+
+.ttl-quaternary {
+	
+}
+
+.ttl-quinary {
+	
+}
+
+.ttl-sidebar {
+  font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+	font-weight: 700;
+  padding: 8px 15px;
+  border-bottom: 1px solid #DDD;
+  margin-bottom: 20px;
+  position: relative;
+  @media #{vars.$sp} {
+    margin-bottom: 15px;
+  }
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+    width: 3px;
+    height: 18px;
+    background: #B81C21;
+    border-radius: 2px;
+  }
+}
+
+.ttl-row {
+  margin-bottom: 60px;
+  @media #{vars.$sp} {
+		margin-bottom: 30px;
+	}
+}
+
+.lead {
+	text-align: center;
+	margin-bottom: 60px;
+	@media #{vars.$sp} {
+		margin-bottom: 30px;
+	}
+  &.taL {
+    text-align: left;
+  }
+}
+
+.note {
+	font-size: clamp(10px, (12 / vars.$max * 100vw), 12px);
+}

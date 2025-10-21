@@ -1,0 +1,18 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  文章のスタイル設定
+  ----------------
+*/
+
+body {
+  font-family: vars.$font-family;
+  font-size: clamp(13px, (15 / vars.$max * 100vw), 15px); //最小値, 基準値, 最大値
+  line-height: 2;
+  pre {
+    font-family: vars.$font-family;
+    margin: 0;
+  }
+}
+
+// ↑　vwの計算方法：PC文字サイズ ÷ PC幅 × 100

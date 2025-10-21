@@ -1,0 +1,80 @@
+@use "../1-tools/vars";
+.pagination {
+  margin-top: 50px;
+  @media #{vars.$sp} {
+    margin-top: 20px;
+  }
+  .screen-reader-text {
+    display: none;
+  }
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    .page-numbers {
+      width: 35px;
+      height: 35px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      border-radius: 50%;
+      background-color: #F5F7F7;
+      @media #{vars.$sp} {
+        width: 30px;
+        height: 30px;
+      }
+      &:hover {
+        opacity: 1;
+        color: #fff;
+        background-color: #222;
+      }
+      &.prev {
+        margin-right: 20px;
+        width: auto;
+        height: auto;
+        position: relative;
+        @media #{vars.$sp} {
+          margin-right: 15px;
+        }
+        &::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          margin: auto;
+          width: 12px;
+          height: 8px;
+          background: url("../img/common/prev.svg") 50% / contain no-repeat;
+        }
+      }
+      &.next {
+        margin-left: 20px;
+        width: auto;
+        height: auto;
+        position: relative;
+        @media #{vars.$sp} {
+          margin-left: 15px;
+        }
+        &::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          margin: auto;
+          width: 12px;
+          height: 8px;
+          background: url("../img/common/next.svg") 50% / contain no-repeat;
+        }
+      }
+      &.current {
+        color: #fff;
+        background-color: #222;
+      }
+    }
+  }
+}

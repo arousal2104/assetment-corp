@@ -1,0 +1,126 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}  
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main class="blog sng">
+
+  <section class="breadcrumb">
+    <div class="containers">
+      <ul class="flex fS">
+        <li><a href="/">TOP</a></li>
+        <li><a href="/blog/">社内ブログTOP</a></li>
+        <li>ブログ詳細</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="">
+    <div class="containers-m narrow flex">
+
+      <article class="main-conts single">
+
+        <h1 class="single__h1">タイトルが入ります。タイトルが入ります。</h1>
+
+        <div class="flex fS aiC gap10 single__time">
+          <span class="time">2025年●月●日</span>
+          <span class="cat">やってみた</span>
+        </div>
+
+        <!-- SNSシェアボタン -->
+        <ul class="flex gap20 fS aiC sns-share">
+          <li><a href="#"><img src="/assets/img/common/fb.svg" alt="Facebook" loading="lazy" decoding="async" width="" height=""></a></li>
+          <li><a href="#"><img src="/assets/img/common/x.svg" alt="Twitter" loading="lazy" decoding="async" width="" height=""></a></li>
+        </ul>
+
+        <div class="single__img">
+          <img src="/assets/img/common/img-single01.webp" alt="" loading="lazy" decoding="async" width="" height="">
+        </div>
+
+        <div class="single__lead">リード文が入ります〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇</div>
+
+        <div class="single__toc">
+          <div class="single__toc--ttl">目次</div>
+          <dl>
+            <dt><a href="#">見出し①</a></dt>
+            <dt><a href="#">見出し②</a></dt>
+            <dd>
+              <ul>
+                <li><a href="#">小見出し</a></li>
+                <li><a href="#">小見出し</a></li>
+              </ul>
+            </dd>
+            <dt><a href="#">見出し③</a></dt>
+            <dd>
+              <ul>
+                <li><a href="#">小見出し</a></li>
+                <li><a href="#">小見出し</a></li>
+              </ul>
+            </dd>
+            <dt><a href="#">まとめ</a></dt>
+          </dl>
+        </div>
+
+        <h2 class="single__h2">見出し①</h2>
+
+        <div class="single__txt">
+          <p>本文が入ります〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇</p>
+          <p>本文が入ります〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇</p>
+          <p>本文が入ります〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇</p>
+        </div>
+
+        <h3 class="single__h3">見出し②</h3>
+
+        <div class="single__txt">
+          <p>本文が入ります〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇</p>
+          <p>本文が入ります〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇</p>
+          <p>本文が入ります〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇</p>
+        </div>
+
+        <h4 class="single__h4">小見出し</h4>
+
+        <div class="single__txt">
+          <p>本文が入ります〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇</p>
+          <p>本文が入ります〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇</p>
+          <p>本文が入ります〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇</p>
+          <p>関連ブログ : <a href="#">ブログタイトルを記載します。</a></p>
+        </div>
+
+        <h4 class="single__h4">小見出し</h4>
+
+        <div class="single__txt">
+          <p>本文が入ります〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇</p>
+          <p>本文が入ります〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇</p>
+        </div>
+
+        <div class="relation">
+          <h4 class="relation__ttl">関連ブログ</h4>
+          {% include 'partial/main-conts.njk' %}
+        </div>
+        
+      </article>
+
+      {% include 'partial/sidebar.njk' %}
+      
+    </div>
+  </section>
+
+</main>
+
+{% endblock %}

@@ -1,0 +1,39 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  社内ブログ
+  ----------------
+*/
+
+.blog {
+
+  .hero-lower {
+    background: url("../img/blog/bg-hero.webp") 50% / cover no-repeat;
+    @media #{vars.$sp} {
+      background-position: 60% 50%;
+    }
+    &__txt {
+      margin-top: 20px;
+      @media #{vars.$sp} {
+        margin-top: 15px;
+      }
+    }
+  }
+
+  &.arc {
+    .article__ttl {
+      display: none;
+    }
+  }
+
+  blockquote.wp-embedded-content {
+    display: none !important;
+  }
+  iframe.wp-embedded-content {
+    position: relative !important;
+    visibility: visible !important;
+    min-width: 538px;
+    min-height: 305px;
+  }
+
+}

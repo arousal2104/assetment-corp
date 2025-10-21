@@ -1,0 +1,65 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}  
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main class="sitemap">
+
+  <section class="breadcrumb">
+    <div class="containers">
+      <ul class="flex fS">
+        <li><a href="/">TOP</a></li>
+        <li>サイトマップ</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sitemap__box">
+    <div class="containers">
+      <h1 class="ttl-primary-lower">サイトマップ</h1>
+      <div class="group">
+        <nav class="group__nav">
+          <div class="group__nav--list">
+            <nav><h3><a href="/">トップページ</a></h3></nav>
+            <nav><h3><a href="/company/">当社について</a></h3></nav>
+            <nav><h3><a href="/mission/">ミッション</a></h3></nav>
+            <nav><h3><a href="/profile/">会社情報</a></h3></nav>
+            <nav><h3><a href="/recruit/">採用情報</a></h3></nav>
+            <nav><h3><a href="/blog/">社内ブログ</a></h3></nav>
+            <nav><h3><a href="/privacy/">プライバシーポリシー</a></h3></nav>
+            <nav><h3><a href="/security/">情報セキュリティ基本設定</a></h3></nav>
+            <nav><h3><a href="/csr/">CSR方針</a></h3></nav>
+            <nav><h3><a href="https://www.assetment.net/content/">コンテンツの引用・転載について</a></h3></nav>
+            <nav>
+              <h3><span>お問い合わせ</span></h3>
+              <ul>
+                <li><a href="https://www.assetment.net/contact/" target="_blank" class="blank">Assetment Neoに関するお問い合わせ</a></li>
+                <li><a href="/contact/other/">アライアンスや採用、その他お問い合わせ</a></li>
+                <li><a href="https://support.assetmentneo.net/support/login" target="_blank" class="blank">Assetment Neoをご利用中のお客様</a></li>
+              </ul>
+            </nav>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+{% endblock %}

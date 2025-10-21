@@ -1,0 +1,113 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  採用情報
+  ----------------
+*/
+
+.recruit {
+
+  .hero-lower {
+    background: url("../img/recruit/bg-hero.webp") 50% / cover no-repeat;
+    @media #{vars.$sp} {
+      background-position: 60% 50%;
+    }
+  }
+
+  .ttl-primary-lower.tiny {
+    margin-bottom: 50px;
+    color: #262D4D;
+  }
+
+  .intro .card__box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    &--ttl {
+      font-size: clamp(18px, (24 / vars.$max * 100vw), 24px);
+      line-height: 1.5;
+    }
+    .more {
+      margin-top: auto;
+    }
+  }
+
+  .atmosphere {
+    background: #F5F7F7;
+    .ttl-primary-lower {
+      @media #{vars.$sp} {
+        margin-bottom: 15px;
+        text-align: center;
+        width: 100%;
+      }
+    }
+    .lead {
+      text-align: left;
+      margin-bottom: 0;
+      margin-left: 60px;
+      @media #{vars.$sp} {
+        margin-left: 0;
+        width: 100%;
+        text-align: center;
+      }
+      a {
+        display: inline;
+        text-decoration: underline;
+        color: #B81C21;
+        &:hover {
+          text-decoration: none;
+        }
+      }
+    }
+    .pic::after {
+      content: none;
+    }
+    .pic__box--img {
+      margin-bottom: 0;
+    }
+  }
+
+  .office {
+    background: #E8EDED;
+    .ttl-primary-lower {
+      @media #{vars.$sp} {
+        margin-bottom: 15px;
+        text-align: center;
+        width: 100%;
+      }
+    }
+    .lead {
+      margin-bottom: 0;
+      margin-left: 60px;
+      @media #{vars.$sp} {
+        margin-left: 0;
+        width: 100%;
+      }
+    }
+    .pic::after {
+      content: none;
+    }
+    .pic__box--txt {
+      text-align: left;
+    }
+  }
+
+  .know {
+    .ttl-primary-lower {
+      margin-bottom: 30px;
+      @media #{vars.$sp} {
+        margin-bottom: 15px;
+      }
+    }
+    .pic__box:hover {
+      opacity: 1;
+      .pic__box--ttl {
+        color: #b81c21;
+      }
+      .pic__box--img img {
+        transform: scale(1.1);
+      }
+    }
+  }
+
+}

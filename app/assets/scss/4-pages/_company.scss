@@ -1,0 +1,23 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  当社について
+  ----------------
+*/
+
+.company {
+  
+  .hero-lower {
+    background: url("../img/company/bg-hero.webp") 50% / cover no-repeat;
+    @media #{vars.$sp} {
+      background-position: 70% 50%;
+    }
+    .ttl-primary-lower b {
+      padding: 0;
+      &::before,&::after {
+        content: none;
+      }
+    }
+  }
+
+}
